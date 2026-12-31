@@ -71,7 +71,7 @@ subtle = "2"
 serde_yaml = "0.9"
 
 # JWT
-jsonwebtoken = "9"
+jsonwebtoken = "10"
 
 # WAL integrity
 crc32fast = "1.4"
